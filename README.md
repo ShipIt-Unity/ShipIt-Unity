@@ -25,7 +25,7 @@ These previews describe work in progress. Check the ShipIt website for availabil
 
 **Game services**
 
-[PlayFab Toolkit](https://github.com/ShipIt-Unity/shipit-playfab-toolkit) · Purchase Reliability Toolkit
+[PlayFab Toolkit](https://github.com/ShipIt-Unity/shipit-playfab-toolkit) · [Purchase Reliability Toolkit](https://github.com/ShipIt-Unity/shipit-purchase-reliability-toolkit)
 
 These repositories contain product information only. Source code and packages are private.
 
